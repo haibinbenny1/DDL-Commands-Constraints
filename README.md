@@ -1,4 +1,4 @@
-# MySQL Assignment 1 – DDL Commands & Constraints
+# DDL Commands & Constraints
 
 ## Project Overview
 This assignment focuses on learning MySQL DDL commands and database constraints by creating and modifying an Employee Database.
